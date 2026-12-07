@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Versalo — Sell in 30 languages by Friday</title>
+  <meta name="description" content="Versalo translates your Shopify store into 30 languages in one click. Starter is $19 a month — go live before the weekend.">
+  <link rel="canonical" href="https://karol-devgit.github.io/versalo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Versalo">
+  <meta property="og:title" content="Sell in 30 languages by Friday">
+  <meta property="og:description" content="Versalo translates your Shopify store into 30 languages in one click. Starter is $19 a month — go live before the weekend.">
+  <meta property="og:url" content="https://karol-devgit.github.io/versalo/">
+  <meta property="og:image" content="https://karol-devgit.github.io/versalo/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Versalo. Sell in 30 languages by Friday.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sell in 30 languages by Friday">
+  <meta name="twitter:description" content="Versalo translates your Shopify store into 30 languages in one click. Starter is $19 a month — go live before the weekend.">
+  <meta name="twitter:image" content="https://karol-devgit.github.io/versalo/og.png">
+  <meta name="theme-color" content="#f3f0e8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1814'/%3E%3Cpath d='M8 9h3.2l4.8 10.2L20.8 9H24l-7.1 15h-1.8L8 9z' fill='%23f4f0e8'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f0e8;
+      --ink: #1a1814;
+      --muted: #5c574e;
+      --line: #ddd6c8;
+      --paper: #faf7f2;
+      --white: #fffcf8;
+      --accent: #9a3412;
+      --bad: #9f1239;
+      --good: #14532d;
+      --good-bg: #e7f5ec;
+      --good-line: #b7dcc4;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      overflow-wrap: break-word;
+    }
+
+    img, svg { max-width: 100%; }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 20px;
+      min-height: 72px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      font-size: 1.125rem;
+    }
+
+    .brand svg { flex: 0 0 auto; }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 18px;
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    .nav a:hover { color: var(--ink); }
+
+    .hero { padding: 48px 0 28px; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.03em; line-height: 1.08; }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2.6rem, 5.4vw, 4.35rem);
+      line-height: 1.02;
+      max-width: min(11.5em, 100%);
+      text-wrap: balance;
+    }
+
+    .lead {
+      margin: 0 0 26px;
+      max-width: 38rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--ink);
+      color: #f7f4ee;
+      font: inherit;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .button:hover { background: #322c26; }
+
+    .button:focus-visible,
+    input:focus-visible,
+    a:focus-visible,
+    .success:focus {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .preview {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 18px 8px;
+      box-shadow: 0 18px 40px rgba(26, 24, 20, 0.05);
+    }
+
+    .preview-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 6px;
+    }
+
+    .preview-product {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+
+    .preview-price {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    .swatch {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background:
+        linear-gradient(160deg, #efe6d6 0%, #d7c4a4 55%, #c4a882 100%);
+      flex: 0 0 auto;
+    }
+
+    .lang-row {
+      display: grid;
+      grid-template-columns: 2.2rem minmax(0, 1fr);
+      gap: 10px;
+      align-items: baseline;
+      padding: 11px 0;
+      border-bottom: 1px solid #eee8dc;
+    }
+
+    .lang-row:last-child { border-bottom: 0; }
+
+    .lang-row span {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .lang-row p { margin: 0; }
+
+    .benefits { padding: 36px 0 20px; }
+
+    .benefits h2, .section-title {
+      margin: 0 0 22px;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      border-top: 1px solid var(--line);
+    }
+
+    .benefit { padding: 22px 0; }
+
+    .benefit + .benefit { border-top: 1px solid var(--line); }
+
+    .index {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .benefit h3 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+    }
+
+    .benefit p { margin: 0; color: var(--muted); }
+
+    .offer { padding: 28px 0 72px; }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      border-radius: 18px;
+      padding: 24px 22px 22px;
+      min-width: 0;
+    }
+
+    .price-card {
+      background: var(--ink);
+      color: #f6f2ea;
+    }
+
+    .price-card .eyebrow { color: #f0b089; }
+
+    .price-card h2 {
+      margin: 0;
+      font-size: 2.4rem;
+      color: #fff;
+    }
+
+    .plan-for {
+      margin: 8px 0 0;
+      color: #d9d0c3;
+    }
+
+    .price {
+      margin: 22px 0 18px;
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 6vw, 3.25rem);
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .features {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .features li {
+      position: relative;
+      padding: 9px 0 9px 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      color: #f0ebe3;
+    }
+
+    .features li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.05em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #e8a07a;
+    }
+
+    .signup-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .signup-card h2 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+
+    #signup-intro {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+
+    .field { margin-bottom: 14px; }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9375rem;
+      font-weight: 650;
+    }
+
+    input {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid #d5cec2;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    input[aria-invalid="true"] { border-color: var(--bad); }
+
+    .error {
+      margin: 6px 0 0;
+      color: var(--bad);
+      font-size: 0.875rem;
+      font-weight: 650;
+    }
+
+    .signup-card .button { width: 100%; margin-top: 4px; }
+
+    .success {
+      margin: 8px 0 0;
+      padding: 16px 16px;
+      border: 1px solid var(--good-line);
+      border-radius: 10px;
+      background: var(--good-bg);
+      color: var(--good);
+      font-weight: 650;
+    }
+
+    .error[hidden],
+    .success[hidden],
+    [hidden] { display: none !important; }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 22px 0 28px;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 20px;
+    }
+
+    .site-footer p { margin: 0; }
+
+    @media (min-width: 800px) {
+      .hero { padding: 72px 0 36px; }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+        gap: 56px;
+      }
+      .benefit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .benefit { padding: 28px 28px 8px 0; }
+      .benefit + .benefit {
+        border-top: 0;
+        padding-left: 28px;
+        border-left: 1px solid var(--line);
+      }
+      .offer-grid {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 20px;
+        align-items: stretch;
+      }
+      .card { padding: 32px 30px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#1a1814"></rect>
+          <path d="M8 9h3.2l4.8 10.2L20.8 9H24l-7.1 15h-1.8L8 9z" fill="#f4f0e8"></path>
+        </svg>
+        Versalo
+      </a>
+      <nav class="nav" aria-label="Page">
+        <a href="#benefits">Benefits</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#signup">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Shopify translation</p>
+          <h1>Sell in 30 languages by Friday</h1>
+          <p class="lead">Versalo translates your products, pages, and checkout into 30 languages in one click. Connect your Shopify store today and take international orders before the weekend.</p>
+          <a class="button" href="#signup">Get Starter</a>
+        </div>
+        <aside class="preview" aria-label="A product shown in four languages">
+          <div class="preview-top">
+            <div>
+              <p class="preview-product">Linen market tote</p>
+              <p class="preview-price">One product, ready for every market</p>
+            </div>
+            <div class="swatch" aria-hidden="true"></div>
+          </div>
+          <div class="lang-row"><span>EN</span><p>Linen market tote</p></div>
+          <div class="lang-row"><span>FR</span><p>Cabas en lin</p></div>
+          <div class="lang-row"><span>DE</span><p>Leinen-Tragetasche</p></div>
+          <div class="lang-row"><span>JA</span><p>リネンのマーケットトート</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+      <div class="wrap">
+        <h2>Three reasons stores launch this week</h2>
+        <div class="benefit-grid">
+          <article class="benefit">
+            <p class="index">01</p>
+            <h3>The whole catalog, one click</h3>
+            <p>Products, collections, pages, and policies translate together. No spreadsheets, no copying titles one by one.</p>
+          </article>
+          <article class="benefit">
+            <p class="index">02</p>
+            <h3>It still sounds like you</h3>
+            <p>Versalo keeps your tone, product names, and the words you will not translate. Shoppers read your brand, not a generic machine voice.</p>
+          </article>
+          <article class="benefit">
+            <p class="index">03</p>
+            <h3>Orders before the weekend</h3>
+            <p>Install on Shopify, choose your languages, and publish. Most stores are selling in new markets the same day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" id="pricing">
+      <div class="wrap offer-grid">
+        <article class="card price-card">
+          <p class="eyebrow">Pricing</p>
+          <h2>Starter</h2>
+          <p class="plan-for">For one Shopify store, ready to sell abroad.</p>
+          <p class="price">$19/month</p>
+          <ul class="features">
+            <li>30 languages included</li>
+            <li>Unlimited products and pages</li>
+            <li>Theme and checkout copy</li>
+            <li>Cancel anytime</li>
+          </ul>
+        </article>
+
+        <div class="card signup-card" id="signup">
+          <h2>Sign up</h2>
+          <p id="signup-intro">Name and email are enough. Your plan is Starter.</p>
+          <form id="signup-form" action="#signup" method="post" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="error" id="name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              <p class="error" id="email-error" hidden></p>
+            </div>
+            <button class="button" type="submit">Get Starter</button>
+          </form>
+          <p class="success" id="form-success" role="status" tabindex="-1" hidden></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Versalo</p>
+      <p>Shopify translation. Starter is $19/month.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("signup-form");
+      var nameInput = document.getElementById("name");
+      var emailInput = document.getElementById("email");
+      var nameError = document.getElementById("name-error");
+      var emailError = document.getElementById("email-error");
+      var success = document.getElementById("form-success");
+      var intro = document.getElementById("signup-intro");
+      var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      function showError(input, errorEl, message) {
+        errorEl.textContent = message;
+        errorEl.hidden = false;
+        input.setAttribute("aria-invalid", "true");
+        input.setAttribute("aria-describedby", errorEl.id);
+      }
+
+      function clearError(input, errorEl) {
+        errorEl.textContent = "";
+        errorEl.hidden = true;
+        input.removeAttribute("aria-invalid");
+        input.removeAttribute("aria-describedby");
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        var name = nameInput.value.trim();
+        var email = emailInput.value.trim();
+        var nameMessage = name ? "" : "Enter your name.";
+        var emailMessage = emailPattern.test(email) ? "" : "Enter a valid email address.";
+
+        if (nameMessage) showError(nameInput, nameError, nameMessage);
+        else clearError(nameInput, nameError);
+
+        if (emailMessage) showError(emailInput, emailError, emailMessage);
+        else clearError(emailInput, emailError);
+
+        if (nameMessage || emailMessage) {
+          (nameMessage ? nameInput : emailInput).focus();
+          return;
+        }
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({event: "generate_lead", plan: "starter"});
+
+        success.textContent = "You're signed up for Starter, " + name + ".";
+        intro.hidden = true;
+        form.hidden = true;
+        success.hidden = false;
+        success.focus();
+      });
+    })();
+  </script>
+</body>
+</html>
